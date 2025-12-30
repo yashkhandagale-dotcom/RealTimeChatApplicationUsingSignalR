@@ -1,0 +1,48 @@
+[
+  {
+    "ContainingType": "RealtimeChat.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RealtimeChat.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RealtimeChat.Api.Controllers.HealthController",
+    "Method": "CheckMongo",
+    "RelativePath": "api/health/mongo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RealtimeChat.Controllers.ModelTestController",
+    "Method": "TestMessage",
+    "RelativePath": "api/test/message",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RealtimeChat.Controllers.ModelTestController",
+    "Method": "TestUser",
+    "RelativePath": "api/test/user",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
